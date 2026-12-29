@@ -8,8 +8,19 @@
     <clipPath id="card"><rect x="1" y="1" width="998" height="246" rx="20"/></clipPath>
   </defs>
   <rect x="1" y="1" width="998" height="246" rx="20" fill="url(#bg)" stroke="#334759"/>
-  <g clip-path="url(#card)"><rect x="720" width="280" height="248" fill="url(#grid)"/><path d="M760 220V155L799 116H845L896 65H1000M827 248V192L883 136H930L969 97H1000" fill="none" stroke="#70e1d2" stroke-opacity=".28" stroke-width="2"/><g fill="#70e1d2" fill-opacity=".75"><circle cx="799" cy="116" r="4"/><circle cx="896" cy="65" r="4"/><circle cx="883" cy="136" r="4"/></g></g>
-  <rect x="57" y="40" width="62" height="5" rx="2.5" fill="url(#accent)"/>
-  <g font-family="Arial, Helvetica, sans-serif"><text x="57" y="83" font-size="18" font-weight="600" fill="#70e1d2" letter-spacing="2">@ROJHATUREK</text><text x="54" y="151" font-size="62" font-weight="700" fill="#f0f5fc" letter-spacing="-2">Rojhat Ürek</text><text x="57" y="194" font-size="23" fill="#b6c6d8">Open source · Developer tooling · Reliability</text></g>
-  <g transform="translate(795 69)"><rect width="126" height="106" rx="17" fill="#102638" stroke="#375d71"/><path d="M40 36L22 53l18 17M86 36l18 17-18 17M70 26l-13 54" fill="none" stroke="#78dfd0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g clip-path="url(#card)"><rect x="660" width="340" height="248" fill="url(#grid)"/><path d="M674 0V56L727 109H787M698 248V210L761 147H792M891 96H920L972 44H1000M892 150H943L978 185H1000" fill="none" stroke="#70e1d2" stroke-opacity=".28" stroke-width="2"/><g fill="#70e1d2" fill-opacity=".75"><circle cx="727" cy="109" r="4"/><circle cx="920" cy="96" r="4"/><circle cx="761" cy="147" r="4"/></g></g>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="47" y="118" font-size="86" font-weight="700" fill="#f0f5fc" letter-spacing="-3">Rojhat Ürek</text>
+    <text x="52" y="178" font-size="32" fill="#b6c6d8">Open source · Developer tooling · Reliability</text>
+  </g>
+  <rect x="52" y="207" width="78" height="5" rx="2.5" fill="url(#accent)"/>
+  <g transform="translate(839 124)">
+    <circle r="94" fill="#142a3c" stroke="#375d71" stroke-width="2"/>
+    <g fill="none" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-56 39V-34H-30C2-34 2 4-30 4H-56M-30 4L-6 39" stroke="#f2f7fb"/>
+      <path d="M10-34V10Q10 39 34 39T58 10V-34" stroke="#38d0bd"/>
+    </g>
+    <g fill="#38d0bd"><circle cx="22" cy="-54" r="6"/><circle cx="46" cy="-54" r="6"/></g>
+  </g>
 </svg>
